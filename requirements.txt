@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-text-splitters
+pypdf2
+python-dotenv
+openai
+tiktoken
+matplotlib
+pandas
+sentence-transformers
+numpy
